@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spot the Phishing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>🔐 Spot the Phishing</h1>
+    <p class="subtitle">Is this message REAL or FAKE?</p>
+
+    <div class="message-box" id="message">
+        Loading...
+    </div>
+
+    <div class="buttons">
+        <button class="real" onclick="checkAnswer('real')">✔ REAL</button>
+        <button class="fake" onclick="checkAnswer('fake')">❌ FAKE</button>
+    </div>
+
+    <p id="question-count"></p>
+    <p id="result"></p>
+    <p id="score"></p>
+
+    <button id="nextRound" onclick="startRound()">🔁 Next Participant</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
